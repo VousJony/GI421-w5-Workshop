@@ -325,7 +325,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: '::'
   _addressableToSpawn:
-    m_AssetGUID: 
+    m_AssetGUID: 234703cae2af4b747a5860860ab662c3
     m_SubObjectName: 
     m_SubObjectType: 
     m_SubObjectGUID: 
@@ -356,6 +356,10 @@ PrefabInstance:
     - target: {fileID: 3573447397578554348, guid: 234703cae2af4b747a5860860ab662c3, type: 3}
       propertyPath: m_Name
       value: mountain_terrain
+      objectReference: {fileID: 0}
+    - target: {fileID: 3573447397578554348, guid: 234703cae2af4b747a5860860ab662c3, type: 3}
+      propertyPath: m_IsActive
+      value: 0
       objectReference: {fileID: 0}
     - target: {fileID: 4241475871674130774, guid: 234703cae2af4b747a5860860ab662c3, type: 3}
       propertyPath: m_LocalPosition.x
